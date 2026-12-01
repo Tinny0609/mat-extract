@@ -13,6 +13,8 @@
 
 # Environment
 **/.env
+server.env
+deploy/
 
 # Logs
 *.log

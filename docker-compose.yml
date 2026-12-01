@@ -1,0 +1,26 @@
+services:
+  mat-extract:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mat-extract:latest
+    container_name: mat-extract
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    volumes:
+      # 配置文件（含 LLM Key），只读挂载，不打进镜像
+      - ./server.env:/app/server/.env:ro
+      # 运行期数据：SQLite 数据库、分页图等
+      - ./data:/app/server/data
+      # 上传文件
+      - ./uploads:/app/server/uploads
+    environment:
+      - NODE_ENV=production
+      - TZ=Asia/Shanghai
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3001/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 40s

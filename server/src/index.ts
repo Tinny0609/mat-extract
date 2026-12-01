@@ -2,6 +2,9 @@ import 'dotenv/config';
 import Fastify from 'fastify';
 import cors from '@fastify/cors';
 import multipart from '@fastify/multipart';
+import fastifyStatic from '@fastify/static';
+import * as path from 'path';
+import * as fs from 'fs';
 import { db } from './db';
 import { extractionTasks, modelConfigs, promptTemplates, fieldConfigs } from './db/schema';
 import { eq, inArray } from 'drizzle-orm';
@@ -69,6 +72,26 @@ fastify.register(multipart, {
   },
   attachFieldsToBody: false,
 });
+
+// ===== 生产环境静态托管前端（Docker/单容器部署）=====
+// 前端构建产物位于 client/dist，与后端 dist 同级
+const clientDist = path.join(__dirname, '..', '..', 'client', 'dist');
+if (fs.existsSync(path.join(clientDist, 'index.html'))) {
+  fastify.register(fastifyStatic, {
+    root: clientDist,
+    prefix: '/',
+    wildcard: false,
+  });
+  // SPA 路由回退：非 /api 的未命中请求统一返回 index.html
+  fastify.setNotFoundHandler((req, reply) => {
+    if (req.raw.url && req.raw.url.startsWith('/api')) {
+      reply.code(404).send({ error: 'Not Found', url: req.raw.url });
+      return;
+    }
+    reply.sendFile('index.html');
+  });
+  logger.info(`前端静态资源已启用: ${clientDist}`);
+}
 
 // 允许 Content-Type: application/json 但空 body 的请求（部分 HTTP 客户端在 DELETE/POST 无参时会这样发）
 fastify.addContentTypeParser('application/json', { parseAs: 'string' }, (_req, body, done) => {
@@ -301,8 +324,8 @@ async function main() {
       logger.info(`字段别名已同步到归一化模块: ${flatAliases.length} 个`);
     }
 
-    await fastify.listen({ port: PORT });
-    logger.info(`Server running on http://localhost:${PORT}`);
+    await fastify.listen({ port: PORT, host: '0.0.0.0' });
+    logger.info(`Server running on http://0.0.0.0:${PORT}`);
     // 服务启动后异步恢复 pending 任务
     restorePendingTasks();
   } catch (err) {
