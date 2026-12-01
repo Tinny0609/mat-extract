@@ -1,0 +1,36 @@
+{
+  "kind": "sample",
+  "band": "M",
+  "sampleId": "bcfa0b41-f9f7-4c4d-9ede-8c26af9c6d0c",
+  "config": "B_hydrogen",
+  "title": "329.中外不锈钢管标准细节比较研究(之一)(续)从欧美不锈钢管标准中的泄漏密实性试验条款看不锈钢管制造质量监管.pdf - 329.中外不锈钢管标准细节比较研究(之一)(续)从欧美不锈钢管标准中的泄漏密实性试验条款看不锈钢管制造质量监管.pdf",
+  "textLen": 15209,
+  "batchCount": 3,
+  "okBatches": 3,
+  "failBatches": 0,
+  "totalRecords": 0,
+  "nonEmptyFieldCount": 0,
+  "grades": [],
+  "ms": 4723,
+  "batches": [
+    {
+      "index": 0,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 221
+    },
+    {
+      "index": 1,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 260
+    },
+    {
+      "index": 2,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 14
+    }
+  ],
+  "records": []
+}

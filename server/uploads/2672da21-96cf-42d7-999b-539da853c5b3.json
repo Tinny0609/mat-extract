@@ -1,0 +1,35 @@
+{
+  "name": "mat-extract-server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "drizzle-kit migrate",
+    "db:generate": "drizzle-kit generate",
+    "db:seed": "tsx src/db/seed.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^8.4.0",
+    "@fastify/multipart": "^7.7.3",
+    "axios": "^1.16.1",
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^4.28.1",
+    "form-data": "^4.0.5",
+    "multer": "^2.1.1",
+    "openai": "^4.67.3",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^22.15.3",
+    "@types/uuid": "^10.0.0",
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.2",
+    "uuid": "^14.0.0"
+  }
+}

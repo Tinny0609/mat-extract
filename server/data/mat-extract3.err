@@ -1,0 +1,5 @@
+/COM,ANSYS RELEASE 2024 R1           BUILD 24.1      UP20231106       14:00:28
+
+ *** ERROR ***                           CP =       0.078   TIME= 14:00:29
+ Data file D:\TRAE\mat-extract\server\data\mat-extract.db has incorrect  
+ format, is missing READ/WRITE permission, or is empty for RESUME.       

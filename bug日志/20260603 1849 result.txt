@@ -1,0 +1,1168 @@
+ "results": {
+    "model_a": [
+      {
+        "batch_index": 0,
+        "result": []
+      },
+      {
+        "batch_index": 1,
+        "result": [
+          {
+            "序号": null,
+            "体系编码": null,
+            "体系名称": null,
+            "所属国家": null,
+            "标准号": null,
+            "标准名称": null,
+            "发布日期": null,
+            "牌号": null,
+            "材料号": null,
+            "分类": null,
+            "用途": null,
+            "交货状态": null,
+            "规格": null,
+            "Fe": null,
+            "C": null,
+            "Mn": null,
+            "Si": null,
+            "S": null,
+            "P": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "其他元素": null,
+            "Ceq公式": null,
+            "Ceq数值": null,
+            "Pcm公式": null,
+            "Pcm数值": null,
+            "冶炼工艺": null,
+            "铸造工艺": null,
+            "成型工艺": null,
+            "热处理工艺": null,
+            "表面处理工艺": null,
+            "抗拉强度": null,
+            "屈服强度": null,
+            "伸长率": null,
+            "断面收缩率": null,
+            "冲击功": null,
+            "硬度": null,
+            "弯曲直径": null,
+            "弯曲角度": null,
+            "冲击温度": null,
+            "力学性能类型": null,
+            "力学性能备注": null,
+            "化学成分备注": null,
+            "grade_name": null
+          }
+        ]
+      },
+      {
+        "batch_index": 2,
+        "result": []
+      },
+      {
+        "batch_index": 3,
+        "result": []
+      },
+      {
+        "batch_index": 4,
+        "result": [
+          {
+            "grade_name": null,
+            "standard_no": null,
+            "standard_name": null,
+            "country": null,
+            "classification": null,
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "chemical_composition": {
+              "C": 0.25,
+              "Si": null,
+              "Mn": null,
+              "P": null,
+              "S": null,
+              "Cr": null,
+              "Ni": null,
+              "Mo": null,
+              "V": null,
+              "Ti": null,
+              "Al": null,
+              "N": null,
+              "Fe": null,
+              "others": null
+            },
+            "ceq": null,
+            "pcm": null,
+            "smelting_process": null,
+            "casting_process": null,
+            "forming_process": null,
+            "heat_treatment": null,
+            "surface_treatment": null,
+            "mechanical_properties": {
+              "tensile_strength": null,
+              "yield_strength": null,
+              "elongation": null,
+              "reduction_of_area": null,
+              "impact_energy": null,
+              "hardness": null,
+              "bending_diameter": null,
+              "bending_angle": null,
+              "impact_temperature": null,
+              "type": null,
+              "remark": null
+            },
+            "chemical_remark": null,
+            "mechanical_remark": null,
+            "publish_date": null,
+            "material_no": null,
+            "system_code": null,
+            "system_name": null,
+            "sequence_no": null
+          }
+        ]
+      },
+      {
+        "batch_index": 5,
+        "result": []
+      },
+      {
+        "batch_index": 6,
+        "result": []
+      },
+      {
+        "batch_index": 7,
+        "result": []
+      },
+      {
+        "batch_index": 8,
+        "result": [
+          {
+            "grade_name": null,
+            "standard_no": null,
+            "standard_name": null,
+            "country": null,
+            "system_code": null,
+            "system_name": null,
+            "release_date": null,
+            "classification": null,
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "material_no": null,
+            "ceq_formula": null,
+            "ceq_value": null,
+            "pcm_formula": null,
+            "pcm_value": null,
+            "smelting_process": null,
+            "casting_process": null,
+            "forming_process": null,
+            "heat_treatment": null,
+            "surface_treatment": null,
+            "chemical_composition": {
+              "Fe": null,
+              "C": null,
+              "Mn": null,
+              "Si": null,
+              "S": null,
+              "P": null,
+              "Cr": null,
+              "Ni": null,
+              "Mo": null,
+              "V": null,
+              "Ti": null,
+              "Al": null,
+              "N": null,
+              "Cu": null,
+              "Nb": null,
+              "B": null,
+              "others": null
+            },
+            "chemical_composition_note": null,
+            "mechanical_properties": {
+              "tensile_strength": null,
+              "yield_strength": null,
+              "elongation": null,
+              "reduction_of_area": null,
+              "impact_energy": null,
+              "hardness": null,
+              "bending_diameter": null,
+              "bending_angle": null,
+              "impact_temperature": null,
+              "type": null,
+              "remark": null
+            },
+            "mechanical_properties_note": null
+          }
+        ]
+      },
+      {
+        "batch_index": 9,
+        "result": []
+      },
+      {
+        "batch_index": 10,
+        "result": []
+      },
+      {
+        "batch_index": 11,
+        "result": []
+      },
+      {
+        "batch_index": 12,
+        "result": [
+          {
+            "serial_number": null,
+            "system_code": null,
+            "system_name": null,
+            "country": null,
+            "standard_number": null,
+            "standard_name": null,
+            "release_date": null,
+            "grade_name": null,
+            "material_number": null,
+            "classification": null,
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "chemical_composition": {
+              "Fe": null,
+              "C": null,
+              "Mn": null,
+              "Si": null,
+              "S": null,
+              "P": null,
+              "Cr": null,
+              "Ni": null,
+              "Mo": null,
+              "V": null,
+              "Ti": null,
+              "Al": null,
+              "N": null,
+              "others": null,
+              "note": null
+            },
+            "carbon_equivalent": {
+              "Ceq_formula": null,
+              "Ceq_value": null,
+              "Pcm_formula": null,
+              "Pcm_value": null
+            },
+            "process_info": {
+              "smelting": null,
+              "casting": null,
+              "forming": null,
+              "heat_treatment": null,
+              "surface_treatment": null
+            },
+            "mechanical_properties": {
+              "tensile_strength": null,
+              "yield_strength": null,
+              "elongation": null,
+              "reduction_of_area": null,
+              "impact_energy": null,
+              "hardness": null,
+              "type": null,
+              "remark": null,
+              "bending_diameter": null,
+              "bending_angle": null,
+              "impact_temperature": null
+            },
+            "chemical_composition_note": null,
+            "mechanical_properties_note": null,
+            "surface_quality": "酸洗表面|表面允许有不影响成型性的局部缺陷,如:轻微划伤、轻微压痕、轻微麻点、轻微辊印及色差等;表面允许有涂油后不明显的轻微停车斑,不允许有欠酸洗、过酸洗等缺陷",
+            "inspection_method": "钢的化学成分分析方法按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86、GB/T 4336、GB/T 20123、GB/T 20125 或通用方法的规定进行，但仲裁时应按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86 的规定进行。每批钢板和钢带的检验项目和试验方法应符合表7的规定。"
+          }
+        ]
+      },
+      {
+        "batch_index": 13,
+        "result": [
+          {
+            "serial_number": null,
+            "system_code": null,
+            "system_name": null,
+            "country": null,
+            "standard_number": null,
+            "standard_name": null,
+            "release_date": null,
+            "grade_name": null,
+            "material_number": null,
+            "classification": null,
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "chemical_composition": null,
+            "carbon_equivalent": null,
+            "smelting_process": null,
+            "casting_process": null,
+            "forming_process": null,
+            "heat_treatment": null,
+            "surface_treatment": null,
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "section_shrinkage": null,
+            "impact_energy": null,
+            "hardness": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null,
+            "mechanical_property_type": null,
+            "mechanical_property_remark": null,
+            "chemical_composition_remark": null,
+            "mechanical_property_note": null
+          }
+        ]
+      },
+      {
+        "batch_index": 14,
+        "result": [
+          {
+            "grade_name": "08F",
+            "standard_no": "GB/T 711—2017",
+            "standard_name": "优质碳素结构钢热轧钢板和钢带",
+            "country": "中国",
+            "release_date": "2017-03-01",
+            "classification": "优质碳素结构钢",
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "chemical_composition": {
+              "C": 0.08,
+              "Si": null,
+              "Mn": null,
+              "P": null,
+              "S": null,
+              "Cr": null,
+              "Ni": null,
+              "Mo": null,
+              "V": null,
+              "Ti": null,
+              "Al": null,
+              "N": null,
+              "Fe": null,
+              "others": null
+            },
+            "ceq": null,
+            "pcm": null,
+            "smelting_process": null,
+            "casting_process": null,
+            "forming_process": null,
+            "heat_treatment": null,
+            "surface_treatment": null,
+            "mechanical_properties": {
+              "tensile_strength": null,
+              "yield_strength": null,
+              "elongation": null,
+              "reduction_of_area": null,
+              "impact_energy": null,
+              "hardness": null,
+              "bending_diameter": null,
+              "bending_angle": null,
+              "impact_temperature": null,
+              "type": null,
+              "remark": null
+            },
+            "chemical_composition_remark": null,
+            "mechanical_properties_remark": null,
+            "grain_size": null,
+            "inspection_rule": "每批由同一牌号、同一炉号、同一厚度、同一轧制或热处理制度的钢板和钢带组成，每批重量不大于60 t。轧制卷重大于30 t的钢带和连轧板可按两个轧制卷组批。",
+            "packaging": "应符合GB/T 247的规定",
+            "marking": "应符合GB/T 247的规定",
+            "quality_certificate": "应符合GB/T 247的规定"
+          }
+        ]
+      },
+      {
+        "batch_index": 15,
+        "result": [
+          {
+            "serial_number": null,
+            "system_code": null,
+            "system_name": null,
+            "country": "中国",
+            "standard_number": "GB/T 711—2017",
+            "standard_name": "优质碳素结构钢热轧钢板和钢带",
+            "issue_date": "2017-03-01",
+            "grade_name": null,
+            "material_number": null,
+            "classification": null,
+            "application": null,
+            "delivery_condition": null,
+            "specification": null,
+            "chemical_composition": null,
+            "ceq_formula": null,
+            "ceq_value": null,
+            "pcm_formula": null,
+            "pcm_value": null,
+            "smelting_process": null,
+            "casting_process": null,
+            "forming_process": null,
+            "heat_treatment": null,
+            "surface_treatment": null,
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "reduction_of_area": null,
+            "impact_energy": null,
+            "hardness": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null,
+            "mechanical_property_type": null,
+            "mechanical_property_remark": null,
+            "chemical_composition_remark": null,
+            "mechanical_property_note": null
+          }
+        ]
+      }
+    ],
+    "model_b": [
+      {
+        "batch_index": 0,
+        "result": [
+          {
+            "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且文本中未提供表1（牌号及化学成分）的具体数据内容，仅出现标题。无法提取有效材料标准数据。"
+          }
+        ]
+      },
+      {
+        "batch_index": 1,
+        "result": [
+          {
+            "error": "输入文本中未提供实际的材料标准数据内容（如牌号、化学成分表格、力学性能等具体数值或描述），仅包含标准文档的章节框架和引用说明（如'表1 牌号及化学成分'，但表1内容缺失）。无法提取任何有效字段值。",
+            "hint": "请提供包含完整表格数据的文本（例如：表1中列出的具体牌号如Q355B、其C/Mn/Si/P/S含量、标准号GB/T 1591-2018等），或上传PDF/图片以便OCR识别真实数据。当前输入不满足提取条件。"
+          }
+        ]
+      },
+      {
+        "batch_index": 2,
+        "result": [
+          {
+            "error": "字段定义缺失：提供的字段列表为多个 `[object Object]`，无法识别具体字段名（如 'grade_name', 'c', 'si', 'mn' 等），因此无法映射提取内容。请提供明确的字段 schema，例如：\n[\n  {\"name\": \"grade_name\", \"type\": \"string\"},\n  {\"name\": \"c_min\", \"type\": \"number\"},\n  {\"name\": \"c_max\", \"type\": \"number\"},\n  ...\n]\n同时，请确认文本是否为某标准（如 GB/T 699、ASTM A29 等）中碳素结构钢/优质碳素结构钢的化学成分表？当前文本含多行竖线分隔数值，疑似表格数据，但缺少表头和牌号标识（如 '20', '25', '30' 等应为 grade_name），且末尾 HTML 片段 `|40|...\u003Ctd style=...` 截断不全。\n\n请补充：\n1. 完整、清晰的字段定义（name 数组）；\n2. 文本对应的标准名称或上下文（如‘GB/T 699-2015 优质碳素结构钢’）；\n3. 若有表头行（如 ‘牌号|C|Si|Mn|P|S|...’），请一并提供。\n否则无法合规生成 JSON 输出。"
+          }
+        ]
+      },
+      {
+        "batch_index": 3,
+        "result": [
+          {
+            "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且输入文本中仅包含部分化学成分表格片段（如C、Si、Mn、P、S等范围值），缺乏标准号、标准名称、发布日期、力学性能、热处理、用途等关键信息。无法按要求提取完整结构化材料标准数据。"
+          }
+        ]
+      },
+      {
+        "batch_index": 4,
+        "result": [
+          {
+            "grade_name": null,
+            "序号": null,
+            "体系编码": null,
+            "体系名称": null,
+            "所属国家": null,
+            "标准号": null,
+            "标准名称": null,
+            "发布日期": null,
+            "牌号": null,
+            "材料号": null,
+            "分类": null,
+            "用途": null,
+            "交货状态": null,
+            "规格": null,
+            "C": 0.2,
+            "Si": 0.3,
+            "Mn": 0.25,
+            "P": null,
+            "S": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "Cu": null,
+            "Nb": null,
+            "B": null,
+            "Sn": null,
+            "As": null,
+            "Sb": null,
+            "Pb": null,
+            "Zn": null,
+            "Ca": null,
+            "Ce": null,
+            "Fe": null,
+            "Ceq": null,
+            "Ceq_公式": null,
+            "Pcm": null,
+            "Pcm_公式": null,
+            "冶炼方法": null,
+            "铸造方法": null,
+            "成型工艺": null,
+            "热处理工艺": null,
+            "表面处理": null,
+            "抗拉强度": null,
+            "屈服强度": null,
+            "伸长率": null,
+            "断面收缩率": null,
+            "冲击功": null,
+            "硬度": null,
+            "弯曲直径": null,
+            "弯曲角度": null,
+            "冲击温度": null,
+            "类型": null,
+            "备注": null,
+            "化学成分备注": null,
+            "力学性能备注": null
+          }
+        ]
+      },
+      {
+        "batch_index": 5,
+        "result": [
+          {
+            "error": "字段名 `[object Object]` 无法解析，提取失败。请提供明确的字段 name 列表（如 `grade_name`, `c_min`, `c_max`, `mn_min`, `mn_max`, `si_min`, `si_max`, `p_max`, `s_max`, `cr_max`, `ni_max`, `mo_max`, `ceq`, `pcm`, `tensile_strength`, `yield_strength`, `elongation`, `impact_energy`, `hardness`, `heat_treatment`, `delivery_condition`, `standard_number`, `standard_name`, `issuing_date`, `country`, `system_code`, `system_name`, `material_number`, `category`, `application`, `specification`, `smelting_process`, `casting_process`, `forming_process`, `surface_treatment`, `bend_diameter`, `bend_angle`, `impact_temperature`, `chemical_remark`, `mechanical_remark` 等）。",
+            "hint": "当前输入中所有字段均为 `[object Object]`，无实际字段名，无法映射到标准数据结构。请校验并提供正确的字段定义（name 字符串数组），例如：['grade_name', 'c_min', 'c_max', 'mn_min', 'mn_max', 'si_min', 'si_max', 'p_max', 's_max', 'cr_max', 'ni_max', 'mo_max']"
+          }
+        ]
+      },
+      {
+        "batch_index": 6,
+        "result": [
+          {
+            "error": "字段列表为未解析的 [object Object] 数组，无法确定具体字段名（如 'C', 'Mn', 'Si', 'S', 'P', 'Cr', 'Ni', 'Cu', 'Als', 'Alt', 'grade_name', 'standard_no', 'country', 'release_date', 'tensile_strength', 等）。",
+            "hint": "请提供明确的字段定义，例如：[{\"name\": \"grade_name\", \"description\": \"牌号名称\"}, {\"name\": \"C\", \"description\": \"碳含量范围，如 0.52~0.60\"}, ...]，否则无法执行结构化提取。当前文本仅含化学成分表格片段（含 55Mn、60Mn、65Mn、70Mn 等牌号及对应 C/Si/Mn/S/P/Cr/Ni/Cu/Als/Alt 数据），但缺失标准号、国家、发布日期、力学性能、热处理等关键字段；且原始字段占位符未展开，导致无法映射。"
+          }
+        ]
+      },
+      {
+        "batch_index": 7,
+        "result": [
+          {
+            "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'c_content', 'tensile_strength' 等）。原始文本中虽含材料标准信息（如牌号、交货状态、化学成分限制、冶炼方法、力学性能引用表等），但缺乏明确的字段映射定义，且未提供实际的表3力学性能数据（仅提到‘应符合表3的规定’，但表3内容未给出），也未提供标准号、发布日期、体系编码等关键元数据。因此，在当前输入下无法生成符合要求的结构化JSON数组。请提供：\n1. 明确的字段 name 列表（如 ['standard_no', 'grade_name', 'chemical_composition', 'delivery_condition', ...]）；\n2. 完整的表3力学性能数据（含各牌号对应的抗拉强度、屈服强度、伸长率等）；\n3. 标准基本信息（如标准号、标准名称、发布日期、所属国家等）。\n否则，无法完成合规提取。"
+          }
+        ]
+      },
+      {
+        "batch_index": 8,
+        "result": []
+      },
+      {
+        "batch_index": 9,
+        "result": [
+          {
+            "error": "字段定义缺失：提供的字段列表为 `[object Object]` 数组，无法识别具体字段名（如 'grade_name', 'tensile_strength' 等）。提取任务依赖明确的字段 schema（含 name、type、业务含义），当前输入未提供有效字段元数据，无法执行结构化提取。请提供完整的字段定义（例如包含 name、description、type 的 JSON Schema 或清晰字段名列表）。",
+            "hint": "示例所需字段定义：['grade_name', 'tensile_strength', 'yield_strength', 'elongation', 'material_number', 'standard_number', ...] 或带完整 metadata 的数组。"
+          }
+        ]
+      },
+      {
+        "batch_index": 10,
+        "result": [
+          {
+            "error": "输入文本中未提供完整的材料标准数据（如标准号、标准名称、发布日期、化学成分、力学性能具体数值表、牌号完整列表等），仅包含部分技术条款和不完整的表格（如表4仅列出10、15、20三个牌号的冲击功，但无对应标准号、化学成分、拉伸性能、热处理工艺等核心字段）。且提取字段列表为 `[object Object]` 占位符，无法识别实际需提取的字段名（如 `standard_number`、`grade_name`、`tensile_strength` 等）。"
+          }
+        ]
+      },
+      {
+        "batch_index": 11,
+        "result": [
+          {
+            "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'standard_number', 'chemical_C', 'tensile_strength' 等）。请提供明确的字段定义（含每个字段的 name 和中文含义），或提供标准文档结构/表头说明，以便准确提取。当前文本仅含冷弯试验、表面质量等通用技术要求，未给出具体牌号的完整材料标准数据（如化学成分、力学性能数值、标准号、发布日期等），且表5中弯曲压头直径使用符号 'a'（代表试样厚度），无具体数值，无法生成符合要求的结构化JSON记录。"
+          }
+        ]
+      },
+      {
+        "batch_index": 12,
+        "result": [
+          {
+            "error": "无法提取材料标准数据：输入文本中未提供任何具体的材料牌号、化学成分、力学性能、标准号、发布日期等关键字段信息。所给文本仅包含表面质量描述、试验方法引用标准及检验项目表格标题，但表格7的具体内容（如牌号、化学成分、力学性能等）完全缺失。根据提取规则，所有字段必须有值或显式填 null，而当前文本不足以生成一条符合要求的完整材料标准记录。"
+          }
+        ]
+      },
+      {
+        "batch_index": 13,
+        "result": [
+          {
+            "error": "输入文本中未提供任何材料标准数据（如牌号、化学成分、力学性能、标准号全称、发布日期、规格等），仅包含检测方法引用（GB/T 223 系列标准）和一张空表标题（表7），无实际可提取的结构化材料参数。无法生成符合要求的材料标准JSON记录。"
+          }
+        ]
+      },
+      {
+        "batch_index": 14,
+        "result": [
+          {
+            "error": "输入文本中未提供任何材料牌号（如 Q235、45、20Mn 等）及对应的化学成分、力学性能、标准号明细等结构化材料标准数据；仅包含检验方法、取样规则、包装标志等通用性条款，以及标准基本信息（GB/T 711—2017、《优质碳素结构钢热轧钢板和钢带》），但无具体牌号的完整技术参数。因此无法提取符合要求的材料标准数据记录。"
+          }
+        ]
+      },
+      {
+        "batch_index": 15,
+        "result": [
+          {
+            "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需要提取的字段名；且提供的文本内容中未包含任何材料牌号、化学成分、力学性能等结构化数据（如表格、牌号列表、成分数值、性能指标等），仅有标准基本信息（标准号 GB/T 711—2017、名称、出版信息等），不满足材料标准数据提取前提。",
+            "hint": "请提供以下任一形式的完整材料标准内容：\n- 含多个牌号的化学成分与力学性能表格（如 Q235B、45、65Mn 等）\n- PDF/图片中可识别的带数据的规范章节（如第5章 技术要求、附录A 成分表）\n- 明确的字段映射关系（例如：'体系编码'对应原文中的'标准号'，'牌号'对应'45'等）\n否则无法执行有效提取。"
+          }
+        ]
+      }
+    ]
+  },
+  "comparison": {
+    "result": {
+      "diffs": [],
+      "finalResult": [
+        {
+          "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且文本中未提供表1（牌号及化学成分）的具体数据内容，仅出现标题。无法提取有效材料标准数据。"
+        },
+        {
+          "chemical_composition": {
+            "C": 0.25,
+            "Si": null,
+            "Mn": null,
+            "P": null,
+            "S": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "Fe": null,
+            "others": null
+          },
+          "mechanical_properties": {
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "reduction_of_area": null,
+            "impact_energy": null,
+            "hardness": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null,
+            "type": null,
+            "remark": null
+          },
+          "error": "输入文本中未提供实际的材料标准数据内容（如牌号、化学成分表格、力学性能等具体数值或描述），仅包含标准文档的章节框架和引用说明（如'表1 牌号及化学成分'，但表1内容缺失）。无法提取任何有效字段值。",
+          "hint": "请提供包含完整表格数据的文本（例如：表1中列出的具体牌号如Q355B、其C/Mn/Si/P/S含量、标准号GB/T 1591-2018等），或上传PDF/图片以便OCR识别真实数据。当前输入不满足提取条件。"
+        },
+        {
+          "chemical_composition": {
+            "Fe": null,
+            "C": null,
+            "Mn": null,
+            "Si": null,
+            "S": null,
+            "P": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "Cu": null,
+            "Nb": null,
+            "B": null,
+            "others": null
+          },
+          "mechanical_properties": {
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "reduction_of_area": null,
+            "impact_energy": null,
+            "hardness": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null,
+            "type": null,
+            "remark": null
+          },
+          "error": "字段定义缺失：提供的字段列表为多个 `[object Object]`，无法识别具体字段名（如 'grade_name', 'c', 'si', 'mn' 等），因此无法映射提取内容。请提供明确的字段 schema，例如：\n[\n  {\"name\": \"grade_name\", \"type\": \"string\"},\n  {\"name\": \"c_min\", \"type\": \"number\"},\n  {\"name\": \"c_max\", \"type\": \"number\"},\n  ...\n]\n同时，请确认文本是否为某标准（如 GB/T 699、ASTM A29 等）中碳素结构钢/优质碳素结构钢的化学成分表？当前文本含多行竖线分隔数值，疑似表格数据，但缺少表头和牌号标识（如 '20', '25', '30' 等应为 grade_name），且末尾 HTML 片段 `|40|...\u003Ctd style=...` 截断不全。\n\n请补充：\n1. 完整、清晰的字段定义（name 数组）；\n2. 文本对应的标准名称或上下文（如‘GB/T 699-2015 优质碳素结构钢’）；\n3. 若有表头行（如 ‘牌号|C|Si|Mn|P|S|...’），请一并提供。\n否则无法合规生成 JSON 输出。"
+        },
+        {
+          "chemical_composition": {
+            "Fe": null,
+            "C": null,
+            "Mn": null,
+            "Si": null,
+            "S": null,
+            "P": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "others": null,
+            "note": null
+          },
+          "carbon_equivalent": {
+            "Ceq_formula": null,
+            "Ceq_value": null,
+            "Pcm_formula": null,
+            "Pcm_value": null
+          },
+          "process_info": {
+            "smelting": null,
+            "casting": null,
+            "forming": null,
+            "heat_treatment": null,
+            "surface_treatment": null
+          },
+          "mechanical_properties": {
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "reduction_of_area": null,
+            "impact_energy": null,
+            "hardness": null,
+            "type": null,
+            "remark": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null
+          },
+          "surface_quality": "酸洗表面|表面允许有不影响成型性的局部缺陷,如:轻微划伤、轻微压痕、轻微麻点、轻微辊印及色差等;表面允许有涂油后不明显的轻微停车斑,不允许有欠酸洗、过酸洗等缺陷",
+          "inspection_method": "钢的化学成分分析方法按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86、GB/T 4336、GB/T 20123、GB/T 20125 或通用方法的规定进行，但仲裁时应按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86 的规定进行。每批钢板和钢带的检验项目和试验方法应符合表7的规定。",
+          "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且输入文本中仅包含部分化学成分表格片段（如C、Si、Mn、P、S等范围值），缺乏标准号、标准名称、发布日期、力学性能、热处理、用途等关键信息。无法按要求提取完整结构化材料标准数据。"
+        },
+        {
+          "grade_name": null,
+          "序号": null,
+          "体系编码": null,
+          "体系名称": null,
+          "所属国家": null,
+          "标准号": null,
+          "标准名称": null,
+          "发布日期": null,
+          "牌号": null,
+          "材料号": null,
+          "分类": null,
+          "用途": null,
+          "交货状态": null,
+          "规格": null,
+          "C": 0.2,
+          "Si": 0.3,
+          "Mn": 0.25,
+          "P": null,
+          "S": null,
+          "Cr": null,
+          "Ni": null,
+          "Mo": null,
+          "V": null,
+          "Ti": null,
+          "Al": null,
+          "N": null,
+          "Cu": null,
+          "Nb": null,
+          "B": null,
+          "Sn": null,
+          "As": null,
+          "Sb": null,
+          "Pb": null,
+          "Zn": null,
+          "Ca": null,
+          "Ce": null,
+          "Fe": null,
+          "Ceq": null,
+          "Ceq_公式": null,
+          "Pcm": null,
+          "Pcm_公式": null,
+          "冶炼方法": null,
+          "铸造方法": null,
+          "成型工艺": null,
+          "热处理工艺": null,
+          "表面处理": null,
+          "抗拉强度": null,
+          "屈服强度": null,
+          "伸长率": null,
+          "断面收缩率": null,
+          "冲击功": null,
+          "硬度": null,
+          "弯曲直径": null,
+          "弯曲角度": null,
+          "冲击温度": null,
+          "类型": null,
+          "备注": null,
+          "化学成分备注": null,
+          "力学性能备注": null
+        },
+        {
+          "grade_name": "08F",
+          "standard_no": "GB/T 711—2017",
+          "standard_name": "优质碳素结构钢热轧钢板和钢带",
+          "country": "中国",
+          "release_date": "2017-03-01",
+          "classification": "优质碳素结构钢",
+          "application": null,
+          "delivery_condition": null,
+          "specification": null,
+          "chemical_composition": {
+            "C": 0.08,
+            "Si": null,
+            "Mn": null,
+            "P": null,
+            "S": null,
+            "Cr": null,
+            "Ni": null,
+            "Mo": null,
+            "V": null,
+            "Ti": null,
+            "Al": null,
+            "N": null,
+            "Fe": null,
+            "others": null
+          },
+          "ceq": null,
+          "pcm": null,
+          "smelting_process": null,
+          "casting_process": null,
+          "forming_process": null,
+          "heat_treatment": null,
+          "surface_treatment": null,
+          "mechanical_properties": {
+            "tensile_strength": null,
+            "yield_strength": null,
+            "elongation": null,
+            "reduction_of_area": null,
+            "impact_energy": null,
+            "hardness": null,
+            "bending_diameter": null,
+            "bending_angle": null,
+            "impact_temperature": null,
+            "type": null,
+            "remark": null
+          },
+          "chemical_composition_remark": null,
+          "mechanical_properties_remark": null,
+          "grain_size": null,
+          "inspection_rule": "每批由同一牌号、同一炉号、同一厚度、同一轧制或热处理制度的钢板和钢带组成，每批重量不大于60 t。轧制卷重大于30 t的钢带和连轧板可按两个轧制卷组批。",
+          "packaging": "应符合GB/T 247的规定",
+          "marking": "应符合GB/T 247的规定",
+          "quality_certificate": "应符合GB/T 247的规定"
+        },
+        {
+          "country": "中国",
+          "standard_number": "GB/T 711—2017",
+          "standard_name": "优质碳素结构钢热轧钢板和钢带",
+          "issue_date": "2017-03-01",
+          "error": "字段列表为未解析的 [object Object] 数组，无法确定具体字段名（如 'C', 'Mn', 'Si', 'S', 'P', 'Cr', 'Ni', 'Cu', 'Als', 'Alt', 'grade_name', 'standard_no', 'country', 'release_date', 'tensile_strength', 等）。",
+          "hint": "请提供明确的字段定义，例如：[{\"name\": \"grade_name\", \"description\": \"牌号名称\"}, {\"name\": \"C\", \"description\": \"碳含量范围，如 0.52~0.60\"}, ...]，否则无法执行结构化提取。当前文本仅含化学成分表格片段（含 55Mn、60Mn、65Mn、70Mn 等牌号及对应 C/Si/Mn/S/P/Cr/Ni/Cu/Als/Alt 数据），但缺失标准号、国家、发布日期、力学性能、热处理等关键字段；且原始字段占位符未展开，导致无法映射。"
+        },
+        {
+          "error": "字段名 `[object Object]` 无法解析，提取失败。请提供明确的字段 name 列表（如 `grade_name`, `c_min`, `c_max`, `mn_min`, `mn_max`, `si_min`, `si_max`, `p_max`, `s_max`, `cr_max`, `ni_max`, `mo_max`, `ceq`, `pcm`, `tensile_strength`, `yield_strength`, `elongation`, `impact_energy`, `hardness`, `heat_treatment`, `delivery_condition`, `standard_number`, `standard_name`, `issuing_date`, `country`, `system_code`, `system_name`, `material_number`, `category`, `application`, `specification`, `smelting_process`, `casting_process`, `forming_process`, `surface_treatment`, `bend_diameter`, `bend_angle`, `impact_temperature`, `chemical_remark`, `mechanical_remark` 等）。",
+          "hint": "当前输入中所有字段均为 `[object Object]`，无实际字段名，无法映射到标准数据结构。请校验并提供正确的字段定义（name 字符串数组），例如：['grade_name', 'c_min', 'c_max', 'mn_min', 'mn_max', 'si_min', 'si_max', 'p_max', 's_max', 'cr_max', 'ni_max', 'mo_max']"
+        },
+        {
+          "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'c_content', 'tensile_strength' 等）。原始文本中虽含材料标准信息（如牌号、交货状态、化学成分限制、冶炼方法、力学性能引用表等），但缺乏明确的字段映射定义，且未提供实际的表3力学性能数据（仅提到‘应符合表3的规定’，但表3内容未给出），也未提供标准号、发布日期、体系编码等关键元数据。因此，在当前输入下无法生成符合要求的结构化JSON数组。请提供：\n1. 明确的字段 name 列表（如 ['standard_no', 'grade_name', 'chemical_composition', 'delivery_condition', ...]）；\n2. 完整的表3力学性能数据（含各牌号对应的抗拉强度、屈服强度、伸长率等）；\n3. 标准基本信息（如标准号、标准名称、发布日期、所属国家等）。\n否则，无法完成合规提取。"
+        },
+        {
+          "error": "字段定义缺失：提供的字段列表为 `[object Object]` 数组，无法识别具体字段名（如 'grade_name', 'tensile_strength' 等）。提取任务依赖明确的字段 schema（含 name、type、业务含义），当前输入未提供有效字段元数据，无法执行结构化提取。请提供完整的字段定义（例如包含 name、description、type 的 JSON Schema 或清晰字段名列表）。",
+          "hint": "示例所需字段定义：['grade_name', 'tensile_strength', 'yield_strength', 'elongation', 'material_number', 'standard_number', ...] 或带完整 metadata 的数组。"
+        },
+        {
+          "error": "输入文本中未提供完整的材料标准数据（如标准号、标准名称、发布日期、化学成分、力学性能具体数值表、牌号完整列表等），仅包含部分技术条款和不完整的表格（如表4仅列出10、15、20三个牌号的冲击功，但无对应标准号、化学成分、拉伸性能、热处理工艺等核心字段）。且提取字段列表为 `[object Object]` 占位符，无法识别实际需提取的字段名（如 `standard_number`、`grade_name`、`tensile_strength` 等）。"
+        },
+        {
+          "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'standard_number', 'chemical_C', 'tensile_strength' 等）。请提供明确的字段定义（含每个字段的 name 和中文含义），或提供标准文档结构/表头说明，以便准确提取。当前文本仅含冷弯试验、表面质量等通用技术要求，未给出具体牌号的完整材料标准数据（如化学成分、力学性能数值、标准号、发布日期等），且表5中弯曲压头直径使用符号 'a'（代表试样厚度），无具体数值，无法生成符合要求的结构化JSON记录。"
+        },
+        {
+          "error": "无法提取材料标准数据：输入文本中未提供任何具体的材料牌号、化学成分、力学性能、标准号、发布日期等关键字段信息。所给文本仅包含表面质量描述、试验方法引用标准及检验项目表格标题，但表格7的具体内容（如牌号、化学成分、力学性能等）完全缺失。根据提取规则，所有字段必须有值或显式填 null，而当前文本不足以生成一条符合要求的完整材料标准记录。"
+        },
+        {
+          "error": "输入文本中未提供任何材料标准数据（如牌号、化学成分、力学性能、标准号全称、发布日期、规格等），仅包含检测方法引用（GB/T 223 系列标准）和一张空表标题（表7），无实际可提取的结构化材料参数。无法生成符合要求的材料标准JSON记录。"
+        },
+        {
+          "error": "输入文本中未提供任何材料牌号（如 Q235、45、20Mn 等）及对应的化学成分、力学性能、标准号明细等结构化材料标准数据；仅包含检验方法、取样规则、包装标志等通用性条款，以及标准基本信息（GB/T 711—2017、《优质碳素结构钢热轧钢板和钢带》），但无具体牌号的完整技术参数。因此无法提取符合要求的材料标准数据记录。"
+        },
+        {
+          "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需要提取的字段名；且提供的文本内容中未包含任何材料牌号、化学成分、力学性能等结构化数据（如表格、牌号列表、成分数值、性能指标等），仅有标准基本信息（标准号 GB/T 711—2017、名称、出版信息等），不满足材料标准数据提取前提。",
+          "hint": "请提供以下任一形式的完整材料标准内容：\n- 含多个牌号的化学成分与力学性能表格（如 Q235B、45、65Mn 等）\n- PDF/图片中可识别的带数据的规范章节（如第5章 技术要求、附录A 成分表）\n- 明确的字段映射关系（例如：'体系编码'对应原文中的'标准号'，'牌号'对应'45'等）\n否则无法执行有效提取。"
+        }
+      ]
+    },
+    "final": [
+      {
+        "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且文本中未提供表1（牌号及化学成分）的具体数据内容，仅出现标题。无法提取有效材料标准数据。"
+      },
+      {
+        "chemical_composition": {
+          "C": 0.25,
+          "Si": null,
+          "Mn": null,
+          "P": null,
+          "S": null,
+          "Cr": null,
+          "Ni": null,
+          "Mo": null,
+          "V": null,
+          "Ti": null,
+          "Al": null,
+          "N": null,
+          "Fe": null,
+          "others": null
+        },
+        "mechanical_properties": {
+          "tensile_strength": null,
+          "yield_strength": null,
+          "elongation": null,
+          "reduction_of_area": null,
+          "impact_energy": null,
+          "hardness": null,
+          "bending_diameter": null,
+          "bending_angle": null,
+          "impact_temperature": null,
+          "type": null,
+          "remark": null
+        },
+        "error": "输入文本中未提供实际的材料标准数据内容（如牌号、化学成分表格、力学性能等具体数值或描述），仅包含标准文档的章节框架和引用说明（如'表1 牌号及化学成分'，但表1内容缺失）。无法提取任何有效字段值。",
+        "hint": "请提供包含完整表格数据的文本（例如：表1中列出的具体牌号如Q355B、其C/Mn/Si/P/S含量、标准号GB/T 1591-2018等），或上传PDF/图片以便OCR识别真实数据。当前输入不满足提取条件。"
+      },
+      {
+        "chemical_composition": {
+          "Fe": null,
+          "C": null,
+          "Mn": null,
+          "Si": null,
+          "S": null,
+          "P": null,
+          "Cr": null,
+          "Ni": null,
+          "Mo": null,
+          "V": null,
+          "Ti": null,
+          "Al": null,
+          "N": null,
+          "Cu": null,
+          "Nb": null,
+          "B": null,
+          "others": null
+        },
+        "mechanical_properties": {
+          "tensile_strength": null,
+          "yield_strength": null,
+          "elongation": null,
+          "reduction_of_area": null,
+          "impact_energy": null,
+          "hardness": null,
+          "bending_diameter": null,
+          "bending_angle": null,
+          "impact_temperature": null,
+          "type": null,
+          "remark": null
+        },
+        "error": "字段定义缺失：提供的字段列表为多个 `[object Object]`，无法识别具体字段名（如 'grade_name', 'c', 'si', 'mn' 等），因此无法映射提取内容。请提供明确的字段 schema，例如：\n[\n  {\"name\": \"grade_name\", \"type\": \"string\"},\n  {\"name\": \"c_min\", \"type\": \"number\"},\n  {\"name\": \"c_max\", \"type\": \"number\"},\n  ...\n]\n同时，请确认文本是否为某标准（如 GB/T 699、ASTM A29 等）中碳素结构钢/优质碳素结构钢的化学成分表？当前文本含多行竖线分隔数值，疑似表格数据，但缺少表头和牌号标识（如 '20', '25', '30' 等应为 grade_name），且末尾 HTML 片段 `|40|...\u003Ctd style=...` 截断不全。\n\n请补充：\n1. 完整、清晰的字段定义（name 数组）；\n2. 文本对应的标准名称或上下文（如‘GB/T 699-2015 优质碳素结构钢’）；\n3. 若有表头行（如 ‘牌号|C|Si|Mn|P|S|...’），请一并提供。\n否则无法合规生成 JSON 输出。"
+      },
+      {
+        "chemical_composition": {
+          "Fe": null,
+          "C": null,
+          "Mn": null,
+          "Si": null,
+          "S": null,
+          "P": null,
+          "Cr": null,
+          "Ni": null,
+          "Mo": null,
+          "V": null,
+          "Ti": null,
+          "Al": null,
+          "N": null,
+          "others": null,
+          "note": null
+        },
+        "carbon_equivalent": {
+          "Ceq_formula": null,
+          "Ceq_value": null,
+          "Pcm_formula": null,
+          "Pcm_value": null
+        },
+        "process_info": {
+          "smelting": null,
+          "casting": null,
+          "forming": null,
+          "heat_treatment": null,
+          "surface_treatment": null
+        },
+        "mechanical_properties": {
+          "tensile_strength": null,
+          "yield_strength": null,
+          "elongation": null,
+          "reduction_of_area": null,
+          "impact_energy": null,
+          "hardness": null,
+          "type": null,
+          "remark": null,
+          "bending_diameter": null,
+          "bending_angle": null,
+          "impact_temperature": null
+        },
+        "surface_quality": "酸洗表面|表面允许有不影响成型性的局部缺陷,如:轻微划伤、轻微压痕、轻微麻点、轻微辊印及色差等;表面允许有涂油后不明显的轻微停车斑,不允许有欠酸洗、过酸洗等缺陷",
+        "inspection_method": "钢的化学成分分析方法按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86、GB/T 4336、GB/T 20123、GB/T 20125 或通用方法的规定进行，但仲裁时应按 GB/T 223.5、GB/T 223.12、GB/T 223.19、GB/T 223.23、GB/T 223.37、GB/T 223.59、GB/T 223.64、GB/T 223.68、GB/T 223.86 的规定进行。每批钢板和钢带的检验项目和试验方法应符合表7的规定。",
+        "error": "字段列表为 [object Object] 数组，无法识别具体字段名；且输入文本中仅包含部分化学成分表格片段（如C、Si、Mn、P、S等范围值），缺乏标准号、标准名称、发布日期、力学性能、热处理、用途等关键信息。无法按要求提取完整结构化材料标准数据。"
+      },
+      {
+        "grade_name": null,
+        "序号": null,
+        "体系编码": null,
+        "体系名称": null,
+        "所属国家": null,
+        "标准号": null,
+        "标准名称": null,
+        "发布日期": null,
+        "牌号": null,
+        "材料号": null,
+        "分类": null,
+        "用途": null,
+        "交货状态": null,
+        "规格": null,
+        "C": 0.2,
+        "Si": 0.3,
+        "Mn": 0.25,
+        "P": null,
+        "S": null,
+        "Cr": null,
+        "Ni": null,
+        "Mo": null,
+        "V": null,
+        "Ti": null,
+        "Al": null,
+        "N": null,
+        "Cu": null,
+        "Nb": null,
+        "B": null,
+        "Sn": null,
+        "As": null,
+        "Sb": null,
+        "Pb": null,
+        "Zn": null,
+        "Ca": null,
+        "Ce": null,
+        "Fe": null,
+        "Ceq": null,
+        "Ceq_公式": null,
+        "Pcm": null,
+        "Pcm_公式": null,
+        "冶炼方法": null,
+        "铸造方法": null,
+        "成型工艺": null,
+        "热处理工艺": null,
+        "表面处理": null,
+        "抗拉强度": null,
+        "屈服强度": null,
+        "伸长率": null,
+        "断面收缩率": null,
+        "冲击功": null,
+        "硬度": null,
+        "弯曲直径": null,
+        "弯曲角度": null,
+        "冲击温度": null,
+        "类型": null,
+        "备注": null,
+        "化学成分备注": null,
+        "力学性能备注": null
+      },
+      {
+        "grade_name": "08F",
+        "standard_no": "GB/T 711—2017",
+        "standard_name": "优质碳素结构钢热轧钢板和钢带",
+        "country": "中国",
+        "release_date": "2017-03-01",
+        "classification": "优质碳素结构钢",
+        "application": null,
+        "delivery_condition": null,
+        "specification": null,
+        "chemical_composition": {
+          "C": 0.08,
+          "Si": null,
+          "Mn": null,
+          "P": null,
+          "S": null,
+          "Cr": null,
+          "Ni": null,
+          "Mo": null,
+          "V": null,
+          "Ti": null,
+          "Al": null,
+          "N": null,
+          "Fe": null,
+          "others": null
+        },
+        "ceq": null,
+        "pcm": null,
+        "smelting_process": null,
+        "casting_process": null,
+        "forming_process": null,
+        "heat_treatment": null,
+        "surface_treatment": null,
+        "mechanical_properties": {
+          "tensile_strength": null,
+          "yield_strength": null,
+          "elongation": null,
+          "reduction_of_area": null,
+          "impact_energy": null,
+          "hardness": null,
+          "bending_diameter": null,
+          "bending_angle": null,
+          "impact_temperature": null,
+          "type": null,
+          "remark": null
+        },
+        "chemical_composition_remark": null,
+        "mechanical_properties_remark": null,
+        "grain_size": null,
+        "inspection_rule": "每批由同一牌号、同一炉号、同一厚度、同一轧制或热处理制度的钢板和钢带组成，每批重量不大于60 t。轧制卷重大于30 t的钢带和连轧板可按两个轧制卷组批。",
+        "packaging": "应符合GB/T 247的规定",
+        "marking": "应符合GB/T 247的规定",
+        "quality_certificate": "应符合GB/T 247的规定"
+      },
+      {
+        "country": "中国",
+        "standard_number": "GB/T 711—2017",
+        "standard_name": "优质碳素结构钢热轧钢板和钢带",
+        "issue_date": "2017-03-01",
+        "error": "字段列表为未解析的 [object Object] 数组，无法确定具体字段名（如 'C', 'Mn', 'Si', 'S', 'P', 'Cr', 'Ni', 'Cu', 'Als', 'Alt', 'grade_name', 'standard_no', 'country', 'release_date', 'tensile_strength', 等）。",
+        "hint": "请提供明确的字段定义，例如：[{\"name\": \"grade_name\", \"description\": \"牌号名称\"}, {\"name\": \"C\", \"description\": \"碳含量范围，如 0.52~0.60\"}, ...]，否则无法执行结构化提取。当前文本仅含化学成分表格片段（含 55Mn、60Mn、65Mn、70Mn 等牌号及对应 C/Si/Mn/S/P/Cr/Ni/Cu/Als/Alt 数据），但缺失标准号、国家、发布日期、力学性能、热处理等关键字段；且原始字段占位符未展开，导致无法映射。"
+      },
+      {
+        "error": "字段名 `[object Object]` 无法解析，提取失败。请提供明确的字段 name 列表（如 `grade_name`, `c_min`, `c_max`, `mn_min`, `mn_max`, `si_min`, `si_max`, `p_max`, `s_max`, `cr_max`, `ni_max`, `mo_max`, `ceq`, `pcm`, `tensile_strength`, `yield_strength`, `elongation`, `impact_energy`, `hardness`, `heat_treatment`, `delivery_condition`, `standard_number`, `standard_name`, `issuing_date`, `country`, `system_code`, `system_name`, `material_number`, `category`, `application`, `specification`, `smelting_process`, `casting_process`, `forming_process`, `surface_treatment`, `bend_diameter`, `bend_angle`, `impact_temperature`, `chemical_remark`, `mechanical_remark` 等）。",
+        "hint": "当前输入中所有字段均为 `[object Object]`，无实际字段名，无法映射到标准数据结构。请校验并提供正确的字段定义（name 字符串数组），例如：['grade_name', 'c_min', 'c_max', 'mn_min', 'mn_max', 'si_min', 'si_max', 'p_max', 's_max', 'cr_max', 'ni_max', 'mo_max']"
+      },
+      {
+        "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'c_content', 'tensile_strength' 等）。原始文本中虽含材料标准信息（如牌号、交货状态、化学成分限制、冶炼方法、力学性能引用表等），但缺乏明确的字段映射定义，且未提供实际的表3力学性能数据（仅提到‘应符合表3的规定’，但表3内容未给出），也未提供标准号、发布日期、体系编码等关键元数据。因此，在当前输入下无法生成符合要求的结构化JSON数组。请提供：\n1. 明确的字段 name 列表（如 ['standard_no', 'grade_name', 'chemical_composition', 'delivery_condition', ...]）；\n2. 完整的表3力学性能数据（含各牌号对应的抗拉强度、屈服强度、伸长率等）；\n3. 标准基本信息（如标准号、标准名称、发布日期、所属国家等）。\n否则，无法完成合规提取。"
+      },
+      {
+        "error": "字段定义缺失：提供的字段列表为 `[object Object]` 数组，无法识别具体字段名（如 'grade_name', 'tensile_strength' 等）。提取任务依赖明确的字段 schema（含 name、type、业务含义），当前输入未提供有效字段元数据，无法执行结构化提取。请提供完整的字段定义（例如包含 name、description、type 的 JSON Schema 或清晰字段名列表）。",
+        "hint": "示例所需字段定义：['grade_name', 'tensile_strength', 'yield_strength', 'elongation', 'material_number', 'standard_number', ...] 或带完整 metadata 的数组。"
+      },
+      {
+        "error": "输入文本中未提供完整的材料标准数据（如标准号、标准名称、发布日期、化学成分、力学性能具体数值表、牌号完整列表等），仅包含部分技术条款和不完整的表格（如表4仅列出10、15、20三个牌号的冲击功，但无对应标准号、化学成分、拉伸性能、热处理工艺等核心字段）。且提取字段列表为 `[object Object]` 占位符，无法识别实际需提取的字段名（如 `standard_number`、`grade_name`、`tensile_strength` 等）。"
+      },
+      {
+        "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需提取的字段名（如 'grade_name', 'standard_number', 'chemical_C', 'tensile_strength' 等）。请提供明确的字段定义（含每个字段的 name 和中文含义），或提供标准文档结构/表头说明，以便准确提取。当前文本仅含冷弯试验、表面质量等通用技术要求，未给出具体牌号的完整材料标准数据（如化学成分、力学性能数值、标准号、发布日期等），且表5中弯曲压头直径使用符号 'a'（代表试样厚度），无具体数值，无法生成符合要求的结构化JSON记录。"
+      },
+      {
+        "error": "无法提取材料标准数据：输入文本中未提供任何具体的材料牌号、化学成分、力学性能、标准号、发布日期等关键字段信息。所给文本仅包含表面质量描述、试验方法引用标准及检验项目表格标题，但表格7的具体内容（如牌号、化学成分、力学性能等）完全缺失。根据提取规则，所有字段必须有值或显式填 null，而当前文本不足以生成一条符合要求的完整材料标准记录。"
+      },
+      {
+        "error": "输入文本中未提供任何材料标准数据（如牌号、化学成分、力学性能、标准号全称、发布日期、规格等），仅包含检测方法引用（GB/T 223 系列标准）和一张空表标题（表7），无实际可提取的结构化材料参数。无法生成符合要求的材料标准JSON记录。"
+      },
+      {
+        "error": "输入文本中未提供任何材料牌号（如 Q235、45、20Mn 等）及对应的化学成分、力学性能、标准号明细等结构化材料标准数据；仅包含检验方法、取样规则、包装标志等通用性条款，以及标准基本信息（GB/T 711—2017、《优质碳素结构钢热轧钢板和钢带》），但无具体牌号的完整技术参数。因此无法提取符合要求的材料标准数据记录。"
+      },
+      {
+        "error": "字段列表为未解析的 [object Object] 数组，无法确定具体需要提取的字段名；且提供的文本内容中未包含任何材料牌号、化学成分、力学性能等结构化数据（如表格、牌号列表、成分数值、性能指标等），仅有标准基本信息（标准号 GB/T 711—2017、名称、出版信息等），不满足材料标准数据提取前提。",
+        "hint": "请提供以下任一形式的完整材料标准内容：\n- 含多个牌号的化学成分与力学性能表格（如 Q235B、45、65Mn 等）\n- PDF/图片中可识别的带数据的规范章节（如第5章 技术要求、附录A 成分表）\n- 明确的字段映射关系（例如：'体系编码'对应原文中的'标准号'，'牌号'对应'45'等）\n否则无法执行有效提取。"
+      }
+    ]
+  }
+}

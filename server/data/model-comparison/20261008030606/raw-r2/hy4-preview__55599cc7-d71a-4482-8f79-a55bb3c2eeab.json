@@ -1,0 +1,44 @@
+{
+ "model": "hy4-preview",
+ "provider": "hunyuan",
+ "modelId": "hy4-preview",
+ "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+ "title": "Q345R904L不锈钢复合板焊接接头力学及腐蚀性能的研究.pdf - Q345R904L不锈钢复合板焊接接头力学及腐蚀性能的研究.pdf",
+ "band": "short",
+ "textLen": 8956,
+ "batchCount": 3,
+ "elapsedMs": 5056,
+ "totalRecords": 0,
+ "totalPromptTokens": 0,
+ "totalCompletionTokens": 0,
+ "failCount": 3,
+ "batches": [
+  {
+   "index": 0,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 8001,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 1,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 1455,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 2,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 500,
+   "recordCount": 0,
+   "records": []
+  }
+ ]
+}

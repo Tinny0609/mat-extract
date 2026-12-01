@@ -1,0 +1,16 @@
+{
+  "name": "@trae/mat-extract",
+  "version": "1.0.0",
+  "description": "基于大模型的材料数据提取工具",
+  "scripts": {
+    "server:dev": "cd server && npm run dev",
+    "server:build": "cd server && npm run build",
+    "client:dev": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "build": "npm run server:build && npm run client:build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["LLM", "data-extraction", "materials-science"],
+  "author": "",
+  "license": "MIT"
+}

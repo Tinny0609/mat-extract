@@ -1,0 +1,31 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/.vite/
+
+# Database
+**/*.db
+**/*.db-journal
+**/*.db-shm
+**/*.db-wal
+
+# Environment
+**/.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded files (temporary data)
+server/uploads/
+
+# 内部文档与含密钥的本地脚本/备份（禁止提交）
+.trae/documents/
+server/data/backup/
+server/_switch_hunyuan.ts
+server/_update_hunyuan_key.ts

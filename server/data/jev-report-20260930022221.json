@@ -1,0 +1,219 @@
+{
+  "generatedAt": "2026-09-30T02:22:21.371Z",
+  "persisted": false,
+  "limit": 300,
+  "configFilter": null,
+  "overall": {
+    "tasks": 300,
+    "grades": {
+      "A": 125,
+      "B": 43,
+      "C": 11,
+      "D": 121
+    },
+    "hiGrades": {
+      "A": 125,
+      "B": 43,
+      "C": 11,
+      "D": 121
+    },
+    "hiTasks": 300,
+    "lowConfidence": 0,
+    "dimSum": {
+      "completeness": 15750,
+      "accuracy": 16530,
+      "consistency": 29978,
+      "traceability": 41,
+      "reasonability": 9400
+    },
+    "dimCount": {
+      "completeness": 300,
+      "accuracy": 182,
+      "consistency": 300,
+      "traceability": 1,
+      "reasonability": 96
+    },
+    "partialCount": {
+      "traceability": 299,
+      "completeness": 300,
+      "reasonability": 204,
+      "accuracy": 118
+    },
+    "failed": 0
+  },
+  "byConfig": {
+    "压力容器文献数据字段集": {
+      "tasks": 1,
+      "grades": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "hiGrades": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "hiTasks": 1,
+      "lowConfidence": 0,
+      "dimSum": {
+        "completeness": 100,
+        "accuracy": 100,
+        "consistency": 78,
+        "traceability": 0,
+        "reasonability": 100
+      },
+      "dimCount": {
+        "completeness": 1,
+        "accuracy": 1,
+        "consistency": 1,
+        "traceability": 0,
+        "reasonability": 1
+      },
+      "partialCount": {
+        "traceability": 1,
+        "completeness": 1
+      },
+      "failed": 0
+    },
+    "低密度钢文献数据字段集v3": {
+      "tasks": 299,
+      "grades": {
+        "A": 124,
+        "B": 43,
+        "C": 11,
+        "D": 121
+      },
+      "hiGrades": {
+        "A": 124,
+        "B": 43,
+        "C": 11,
+        "D": 121
+      },
+      "hiTasks": 299,
+      "lowConfidence": 0,
+      "dimSum": {
+        "completeness": 15650,
+        "accuracy": 16430,
+        "consistency": 29900,
+        "traceability": 41,
+        "reasonability": 9300
+      },
+      "dimCount": {
+        "completeness": 299,
+        "accuracy": 181,
+        "consistency": 299,
+        "traceability": 1,
+        "reasonability": 95
+      },
+      "partialCount": {
+        "traceability": 298,
+        "completeness": 299,
+        "reasonability": 204,
+        "accuracy": 118
+      },
+      "failed": 0
+    }
+  },
+  "issueTypes": {
+    "no_block_data": 299,
+    "missing_pre_chain": 300,
+    "missing_element": 177,
+    "low_traceability": 1,
+    "out_of_range": 35,
+    "rule_violation": 2
+  },
+  "samples": [
+    {
+      "taskId": "89dc7c31-23fa-4e37-9ca2-e88ace9d65c8",
+      "cfg": "压力容器文献数据字段集",
+      "totalScore": 94,
+      "grade": "A",
+      "scores": {
+        "completeness": 100,
+        "accuracy": 100,
+        "consistency": 78,
+        "traceability": null,
+        "reasonability": 100
+      },
+      "partialDims": [
+        "traceability",
+        "completeness"
+      ]
+    },
+    {
+      "taskId": "f778888a-1e1d-4248-917a-374b8717ffcf",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 100,
+      "grade": "A",
+      "scores": {
+        "completeness": 100,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": null
+      },
+      "partialDims": [
+        "traceability",
+        "completeness",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "9c759730-1b3e-45b6-9194-f79bfff89bc0",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 50,
+      "grade": "D",
+      "scores": {
+        "completeness": 0,
+        "accuracy": null,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": null
+      },
+      "partialDims": [
+        "traceability",
+        "completeness",
+        "accuracy",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "3ba9bc51-d27e-4ab4-b586-fecc1abffbe2",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 93,
+      "grade": "A",
+      "scores": {
+        "completeness": 100,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": 41,
+        "reasonability": null
+      },
+      "partialDims": [
+        "completeness",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "af5cbe40-7d05-4230-b831-35299c9d9274",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 100,
+      "grade": "A",
+      "scores": {
+        "completeness": 100,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": 100
+      },
+      "partialDims": [
+        "traceability",
+        "completeness"
+      ]
+    }
+  ],
+  "elapsedSec": 0.393
+}

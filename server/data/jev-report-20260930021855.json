@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-09-30T02:18:55.668Z",
+  "persisted": false,
+  "limit": 200,
+  "configFilter": null,
+  "overall": {
+    "tasks": 200,
+    "grades": {
+      "A": 83,
+      "B": 95,
+      "C": 10,
+      "D": 12
+    },
+    "dimSum": {
+      "completeness": 3450,
+      "accuracy": 10485,
+      "consistency": 19978,
+      "traceability": 41,
+      "reasonability": 6000
+    },
+    "dimCount": {
+      "completeness": 117,
+      "accuracy": 117,
+      "consistency": 200,
+      "traceability": 1,
+      "reasonability": 61
+    },
+    "partialCount": {
+      "traceability": 199,
+      "completeness": 200,
+      "reasonability": 139,
+      "accuracy": 83
+    },
+    "failed": 0
+  },
+  "byConfig": {
+    "压力容器文献数据字段集": {
+      "tasks": 1,
+      "grades": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 0
+      },
+      "dimSum": {
+        "completeness": 13,
+        "accuracy": 100,
+        "consistency": 78,
+        "traceability": 0,
+        "reasonability": 100
+      },
+      "dimCount": {
+        "completeness": 1,
+        "accuracy": 1,
+        "consistency": 1,
+        "traceability": 0,
+        "reasonability": 1
+      },
+      "partialCount": {
+        "traceability": 1,
+        "completeness": 1
+      },
+      "failed": 0
+    },
+    "低密度钢文献数据字段集v3": {
+      "tasks": 199,
+      "grades": {
+        "A": 83,
+        "B": 95,
+        "C": 9,
+        "D": 12
+      },
+      "dimSum": {
+        "completeness": 3437,
+        "accuracy": 10385,
+        "consistency": 19900,
+        "traceability": 41,
+        "reasonability": 5900
+      },
+      "dimCount": {
+        "completeness": 116,
+        "accuracy": 116,
+        "consistency": 199,
+        "traceability": 1,
+        "reasonability": 60
+      },
+      "partialCount": {
+        "traceability": 198,
+        "completeness": 199,
+        "reasonability": 139,
+        "accuracy": 83
+      },
+      "failed": 0
+    }
+  },
+  "issueTypes": {
+    "no_block_data": 199,
+    "missing_pre_chain": 200,
+    "low_traceability": 1,
+    "out_of_range": 27,
+    "rule_violation": 1
+  },
+  "samples": [
+    {
+      "taskId": "89dc7c31-23fa-4e37-9ca2-e88ace9d65c8",
+      "cfg": "压力容器文献数据字段集",
+      "totalScore": 70,
+      "grade": "C",
+      "scores": {
+        "completeness": 13,
+        "accuracy": 100,
+        "consistency": 78,
+        "traceability": null,
+        "reasonability": 100
+      },
+      "partialDims": [
+        "traceability",
+        "completeness"
+      ]
+    },
+    {
+      "taskId": "f778888a-1e1d-4248-917a-374b8717ffcf",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 78,
+      "grade": "B",
+      "scores": {
+        "completeness": 29,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": null
+      },
+      "partialDims": [
+        "traceability",
+        "completeness",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "9c759730-1b3e-45b6-9194-f79bfff89bc0",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 100,
+      "grade": "A",
+      "scores": {
+        "completeness": null,
+        "accuracy": null,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": null
+      },
+      "partialDims": [
+        "traceability",
+        "completeness",
+        "accuracy",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "3ba9bc51-d27e-4ab4-b586-fecc1abffbe2",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 73,
+      "grade": "C",
+      "scores": {
+        "completeness": 28,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": 41,
+        "reasonability": null
+      },
+      "partialDims": [
+        "completeness",
+        "reasonability"
+      ]
+    },
+    {
+      "taskId": "af5cbe40-7d05-4230-b831-35299c9d9274",
+      "cfg": "低密度钢文献数据字段集v3",
+      "totalScore": 82,
+      "grade": "B",
+      "scores": {
+        "completeness": 34,
+        "accuracy": 100,
+        "consistency": 100,
+        "traceability": null,
+        "reasonability": 100
+      },
+      "partialDims": [
+        "traceability",
+        "completeness"
+      ]
+    }
+  ],
+  "elapsedSec": 0.269
+}

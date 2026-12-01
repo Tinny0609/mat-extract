@@ -1,0 +1,156 @@
+[
+  {
+    "model": "qwen3.8-max",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 4,
+    "elapsedMs": 225597,
+    "promptTokens": 16758,
+    "completionTokens": 19365
+  },
+  {
+    "model": "qwen3.8-max",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 19,
+    "elapsedMs": 199655,
+    "promptTokens": 26863,
+    "completionTokens": 25906
+  },
+  {
+    "model": "qwen3.8-flash",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 11,
+    "elapsedMs": 125843,
+    "promptTokens": 16758,
+    "completionTokens": 13076
+  },
+  {
+    "model": "qwen3.8-flash",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 7,
+    "elapsedMs": 96630,
+    "promptTokens": 26863,
+    "completionTokens": 9315
+  },
+  {
+    "model": "glm-5.3",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 10,
+    "elapsedMs": 99217,
+    "promptTokens": 15944,
+    "completionTokens": 11802
+  },
+  {
+    "model": "glm-5.3",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 18,
+    "elapsedMs": 125514,
+    "promptTokens": 25823,
+    "completionTokens": 20883
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 9,
+    "elapsedMs": 30774,
+    "promptTokens": 15594,
+    "completionTokens": 8995
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 14,
+    "elapsedMs": 58370,
+    "promptTokens": 25436,
+    "completionTokens": 16273
+  },
+  {
+    "model": "deepseek-v4-flash",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 16,
+    "elapsedMs": 38946,
+    "promptTokens": 15603,
+    "completionTokens": 16784
+  },
+  {
+    "model": "deepseek-v4-flash",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 19,
+    "elapsedMs": 34720,
+    "promptTokens": 25448,
+    "completionTokens": 21233
+  },
+  {
+    "model": "kimi-k3",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 3,
+    "elapsedMs": 41624,
+    "promptTokens": 15699,
+    "completionTokens": 2171
+  },
+  {
+    "model": "kimi-k3",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 0,
+    "totalRecords": 14,
+    "elapsedMs": 177569,
+    "promptTokens": 25505,
+    "completionTokens": 16471
+  },
+  {
+    "model": "hy4-preview",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 3,
+    "totalRecords": 0,
+    "elapsedMs": 5056,
+    "promptTokens": 0,
+    "completionTokens": 0
+  },
+  {
+    "model": "hy4-preview",
+    "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+    "band": "mid",
+    "batchCount": 4,
+    "failCount": 4,
+    "totalRecords": 0,
+    "elapsedMs": 4973,
+    "promptTokens": 0,
+    "completionTokens": 0
+  }
+]

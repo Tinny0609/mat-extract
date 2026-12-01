@@ -1,0 +1,42 @@
+{
+  "kind": "sample",
+  "band": "L",
+  "sampleId": "9b106f35-a93b-4d4a-8ee1-e677e811158b",
+  "config": "B_hydrogen",
+  "title": "834.不锈钢生产转向亚洲市场充满变数.pdf - 834.不锈钢生产转向亚洲市场充满变数.pdf",
+  "textLen": 3405,
+  "batchCount": 4,
+  "okBatches": 4,
+  "failBatches": 0,
+  "totalRecords": 0,
+  "nonEmptyFieldCount": 0,
+  "grades": [],
+  "ms": 1106,
+  "batches": [
+    {
+      "index": 0,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 2
+    },
+    {
+      "index": 1,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 14
+    },
+    {
+      "index": 2,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 2
+    },
+    {
+      "index": 3,
+      "ok": true,
+      "recordCount": 0,
+      "rawLen": 14
+    }
+  ],
+  "records": []
+}

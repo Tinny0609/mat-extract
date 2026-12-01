@@ -1,0 +1,13 @@
+[
+  {
+    "model": "qwen3.8-max",
+    "taskId": "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+    "band": "short",
+    "batchCount": 3,
+    "failCount": 0,
+    "totalRecords": 14,
+    "elapsedMs": 178158,
+    "promptTokens": 16758,
+    "completionTokens": 16804
+  }
+]

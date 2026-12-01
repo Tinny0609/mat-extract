@@ -1,0 +1,53 @@
+{
+ "model": "hy4-preview",
+ "provider": "hunyuan",
+ "modelId": "hy4-preview",
+ "taskId": "683728e4-be1b-410c-a88a-c0851837147e",
+ "title": "核级316LN不锈钢弯管在高温高压水中的应力腐蚀裂纹扩展行为.pdf - 核级316LN不锈钢弯管在高温高压水中的应力腐蚀裂纹扩展行为.pdf",
+ "band": "mid",
+ "textLen": 19255,
+ "batchCount": 4,
+ "elapsedMs": 4973,
+ "totalRecords": 0,
+ "totalPromptTokens": 0,
+ "totalCompletionTokens": 0,
+ "failCount": 4,
+ "batches": [
+  {
+   "index": 0,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7994,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 1,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7988,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 2,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 4273,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 3,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 500,
+   "recordCount": 0,
+   "records": []
+  }
+ ]
+}

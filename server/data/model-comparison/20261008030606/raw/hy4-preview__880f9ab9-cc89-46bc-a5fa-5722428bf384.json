@@ -1,0 +1,89 @@
+{
+ "model": "hy4-preview",
+ "provider": "hunyuan",
+ "modelId": "hy4-preview",
+ "taskId": "880f9ab9-cc89-46bc-a5fa-5722428bf384",
+ "title": "奥氏体不锈钢表面超声滚压强化加工技术及其表面完整性研究.pdf - 奥氏体不锈钢表面超声滚压强化加工技术及其表面完整性研究.pdf",
+ "band": "long",
+ "textLen": 48370,
+ "batchCount": 8,
+ "elapsedMs": 9566,
+ "totalRecords": 0,
+ "totalPromptTokens": 0,
+ "totalCompletionTokens": 0,
+ "failCount": 8,
+ "batches": [
+  {
+   "index": 0,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7976,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 1,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7981,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 2,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 8000,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 3,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7998,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 4,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7981,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 5,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 7951,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 6,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 3483,
+   "recordCount": 0,
+   "records": []
+  },
+  {
+   "index": 7,
+   "ok": false,
+   "error": "402 The free trial quota for the service has been exhausted and postpaid billing is not enabled, so the service cannot be accessed. Please go to Console > Online Inference Service to enable postpaid billing. See: https://console.cloud.tencent.com/tokenhub/inference",
+   "attempts": 3,
+   "inputChars": 500,
+   "recordCount": 0,
+   "records": []
+  }
+ ]
+}

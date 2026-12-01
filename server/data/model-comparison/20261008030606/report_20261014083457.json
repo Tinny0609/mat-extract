@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "title": "MatKM 模型对比实验交付报告",
+    "generatedAt": "2026-10-14T08:34:57.366Z",
+    "experimentDir": "D:/TRAE/mat-extract/server/data/model-comparison/20261008030606",
+    "purpose": "在统一条件下对比 7 个可用模型在抗氢钢文献结构化提取任务上的表现，为 A/B/C 链路选定模型组合",
+    "fixedVariables": {
+      "promptTemplate": "抗氢钢文献数据提取 (system 5168字)",
+      "fieldConfig": "抗氢钢文献数据字段集 (110 字段)",
+      "batchSize": 8000,
+      "overlap": 500,
+      "minBatches": 2,
+      "maxTokens": 16384,
+      "disableThinking": true
+    },
+    "samples": {
+      "count": 12,
+      "bands": {
+        "short": 4,
+        "mid": 4,
+        "long": 4
+      }
+    },
+    "goldStandard": {
+      "count": 2,
+      "taskIds": [
+        "55599cc7-d71a-4482-8f79-a55bb3c2eeab",
+        "683728e4-be1b-410c-a88a-c0851837147e"
+      ]
+    },
+    "totalProducts": 84,
+    "totalBatches": 427,
+    "failureBatches": 13,
+    "totalInTokens": 2935480,
+    "totalOutTokens": 1369035
+  },
+  "weights": {
+    "validity": 0.2,
+    "completeness": 0.25,
+    "accuracy": 0.3,
+    "consistency": 0.15,
+    "efficiency": 0.1
+  },
+  "completenessCaliber": "核心 39 字段（化学成分 + 力学性能 + 牌号）非空率",
+  "ranking": [
+    {
+      "rank": 1,
+      "model": "qwen3.8-flash",
+      "vendor": "阿里云百炼",
+      "scores": {
+        "validity": 100,
+        "completeness": 18.41,
+        "accuracy_F1": 85.71,
+        "consistency": 74.57,
+        "efficiency": 41.42,
+        "total": 65.64
+      },
+      "accuracyDetail": {
+        "TP": 57,
+        "FP": 0,
+        "FN": 19,
+        "extra": 142,
+        "P": 1,
+        "R": 0.75
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 102121,
+        "totalOutputTokens": 202598
+      }
+    },
+    {
+      "rank": 2,
+      "model": "qwen3.8-max",
+      "vendor": "阿里云百炼",
+      "scores": {
+        "validity": 99.17,
+        "completeness": 12.73,
+        "accuracy_F1": 85.71,
+        "consistency": 71.74,
+        "efficiency": 25.27,
+        "total": 62.02
+      },
+      "accuracyDetail": {
+        "TP": 57,
+        "FP": 0,
+        "FN": 19,
+        "extra": 109,
+        "P": 1,
+        "R": 0.75
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 278728,
+        "totalOutputTokens": 289261
+      }
+    },
+    {
+      "rank": 3,
+      "model": "glm-5.3",
+      "vendor": "智谱（经百炼）",
+      "scores": {
+        "validity": 100,
+        "completeness": 16.19,
+        "accuracy_F1": 81.25,
+        "consistency": 62.31,
+        "efficiency": 39.61,
+        "total": 61.73
+      },
+      "accuracyDetail": {
+        "TP": 52,
+        "FP": 0,
+        "FN": 24,
+        "extra": 105,
+        "P": 1,
+        "R": 0.6842
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 92319,
+        "totalOutputTokens": 224922
+      }
+    },
+    {
+      "rank": 4,
+      "model": "deepseek-v4-flash",
+      "vendor": "DeepSeek",
+      "scores": {
+        "validity": 100,
+        "completeness": 13.56,
+        "accuracy_F1": 57.94,
+        "consistency": 73.69,
+        "efficiency": 77.54,
+        "total": 59.58
+      },
+      "accuracyDetail": {
+        "TP": 31,
+        "FP": 0,
+        "FN": 45,
+        "extra": 70,
+        "P": 1,
+        "R": 0.4079
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 22902,
+        "totalOutputTokens": 222215
+      }
+    },
+    {
+      "rank": 5,
+      "model": "kimi-k3",
+      "vendor": "Moonshot",
+      "scores": {
+        "validity": 99.17,
+        "completeness": 16.62,
+        "accuracy_F1": 52.43,
+        "consistency": 57.32,
+        "efficiency": 55.31,
+        "total": 53.85
+      },
+      "accuracyDetail": {
+        "TP": 27,
+        "FP": 0,
+        "FN": 49,
+        "extra": 85,
+        "P": 1,
+        "R": 0.3553
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 215692,
+        "totalOutputTokens": 122397
+      }
+    },
+    {
+      "rank": 6,
+      "model": "deepseek-v4-pro",
+      "vendor": "DeepSeek",
+      "scores": {
+        "validity": 100,
+        "completeness": 14.97,
+        "accuracy_F1": 27.27,
+        "consistency": 76.82,
+        "efficiency": 71.36,
+        "total": 50.58
+      },
+      "accuracyDetail": {
+        "TP": 12,
+        "FP": 0,
+        "FN": 64,
+        "extra": 76,
+        "P": 1,
+        "R": 0.1579
+      },
+      "efficiencyDetail": {
+        "avgMsPerSample": 36614,
+        "totalOutputTokens": 152681
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "model": "hy4-preview",
+      "reason": "免费额度耗尽(HTTP 402)，缺 11 批次，一致性命中 0，数据不完整",
+      "provisionalTotal": 38.77
+    }
+  ],
+  "recommendation": {
+    "A": {
+      "model": "qwen3.8-flash",
+      "vendor": "阿里云百炼",
+      "reason": "准确性并列第一(85.7)、一致性第一(74.6)、能正确拆分多牌号"
+    },
+    "B": {
+      "model": "deepseek-v4-flash",
+      "vendor": "DeepSeek",
+      "reason": "速度第一(22.9s)、厂商与A独立、提供交叉视角"
+    },
+    "C": {
+      "model": "qwen3.8-max",
+      "vendor": "阿里云百炼",
+      "reason": "准确性并列第一(85.7)，仲裁需最强判断力；风险：与A同厂商"
+    },
+    "alternativeC": {
+      "model": "glm-5.3",
+      "vendor": "智谱（经百炼）",
+      "reason": "厂商独立、准确性81.3；但强制开启思考无法关闭，耗时92.3s、成本更高"
+    }
+  },
+  "keyFindings": [
+    "准确性差异全部来自牌号识别：7模型精确率均100%，召回率15.8%~75.0%；能否拆分多牌号决定可用性",
+    "多牌号文档产出不可复现：同样本两次运行牌号Jaccard仅33%~100%，值一致率低至11%（最严重问题）",
+    "单牌号文档区分不出模型差异：683728e4 全部模型召回率100%、Jaccard 100%",
+    "完整性绝对值普遍偏低(12.7%~18.4%)：属字段集与文档主题错配，非模型能力问题"
+  ],
+  "risks": [
+    "hy4-preview 因 402 额度耗尽数据缺失，需开通后付费后重跑补录",
+    "A 与 C 同属阿里，仲裁存在同源偏差；备选 C=glm-5.3（厂商独立但强制思考、更慢更贵）",
+    "多牌号文档一致性不足，建议增加牌号标准化归一环节并保留人工复核",
+    "字段集(110项)与本批文献主题错配，建议按主题细分字段集",
+    "一致性维度仅覆盖 2 篇样本，方向可信但精度有限",
+    "百炼另有 9 个可用模型未参与本轮对比"
+  ]
+}

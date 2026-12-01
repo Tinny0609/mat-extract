@@ -1,0 +1,241 @@
+{
+  "createdAt": "2026-10-23T09:34:51.038Z",
+  "model": "qwen3.8-flash",
+  "overall": {
+    "A": {
+      "n": 10,
+      "hit": 10,
+      "records": 48
+    },
+    "B": {
+      "n": 10,
+      "hit": 7,
+      "records": 84
+    },
+    "CTRL": {
+      "n": 2,
+      "hit": 2,
+      "records": 20
+    }
+  },
+  "byBand": {
+    "H": {
+      "A": {
+        "n": 4,
+        "hit": 4,
+        "records": 25
+      },
+      "B": {
+        "n": 4,
+        "hit": 4,
+        "records": 53
+      }
+    },
+    "M": {
+      "A": {
+        "n": 3,
+        "hit": 3,
+        "records": 13
+      },
+      "B": {
+        "n": 3,
+        "hit": 2,
+        "records": 27
+      }
+    },
+    "L": {
+      "A": {
+        "n": 3,
+        "hit": 3,
+        "records": 10
+      },
+      "B": {
+        "n": 3,
+        "hit": 1,
+        "records": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "band": "H",
+      "sampleId": "9d83226a",
+      "title": "1994.不锈钢材料常温力学性能试验研究.pdf - 1994.不锈钢材料常温力学性能试验研究.pdf",
+      "textLen": 29392,
+      "A_material": {
+        "records": 11,
+        "fields": 10,
+        "grades": 10
+      },
+      "B_hydrogen": {
+        "records": 21,
+        "fields": 20,
+        "grades": 1
+      }
+    },
+    {
+      "band": "H",
+      "sampleId": "fbebfc1f",
+      "title": "1670.近净成形快堆支承环用316H不锈钢锻件的晶粒度与力学性能.pdf - 1670.近净成形快堆支承环用316H不锈钢锻件的晶粒度与力学性能.pdf",
+      "textLen": 27793,
+      "A_material": {
+        "records": 3,
+        "fields": 23,
+        "grades": 2
+      },
+      "B_hydrogen": {
+        "records": 7,
+        "fields": 17,
+        "grades": 1
+      }
+    },
+    {
+      "band": "H",
+      "sampleId": "5a03abd9",
+      "title": "Si含量对铌稳定化奥氏体不锈钢微观组织和力学性能的影响_刘涌涛.pdf - Si含量对铌稳定化奥氏体不锈钢微观组织和力学性能的影响_刘涌涛.pdf",
+      "textLen": 26239,
+      "A_material": {
+        "records": 7,
+        "fields": 37,
+        "grades": 3
+      },
+      "B_hydrogen": {
+        "records": 12,
+        "fields": 41,
+        "grades": 4
+      }
+    },
+    {
+      "band": "H",
+      "sampleId": "30142f8a",
+      "title": "冷变形对S32101双相不锈钢组织和力学性能的影响.pdf - 冷变形对S32101双相不锈钢组织和力学性能的影响.pdf",
+      "textLen": 25196,
+      "A_material": {
+        "records": 4,
+        "fields": 43,
+        "grades": 3
+      },
+      "B_hydrogen": {
+        "records": 13,
+        "fields": 33,
+        "grades": 1
+      }
+    },
+    {
+      "band": "M",
+      "sampleId": "1ca010c8",
+      "title": "氮气辅助316L不锈钢激光-MIG复合焊接组织与耐蚀性能.pdf - 氮气辅助316L不锈钢激光-MIG复合焊接组织与耐蚀性能.pdf",
+      "textLen": 29999,
+      "A_material": {
+        "records": 6,
+        "fields": 27,
+        "grades": 3
+      },
+      "B_hydrogen": {
+        "records": 14,
+        "fields": 16,
+        "grades": 1
+      }
+    },
+    {
+      "band": "M",
+      "sampleId": "5d2baccc",
+      "title": "海洋环境用热轧304L不锈钢-A36碳钢复合钢板的腐蚀行为研究.pdf - 海洋环境用热轧304L不锈钢-A36碳钢复合钢板的腐蚀行为研究.pdf",
+      "textLen": 27483,
+      "A_material": {
+        "records": 6,
+        "fields": 29,
+        "grades": 2
+      },
+      "B_hydrogen": {
+        "records": 13,
+        "fields": 30,
+        "grades": 3
+      }
+    },
+    {
+      "band": "M",
+      "sampleId": "bcfa0b41",
+      "title": "329.中外不锈钢管标准细节比较研究(之一)(续)从欧美不锈钢管标准中的泄漏密实性试验条款看不锈钢管制造质量监管.pdf - 329.中外不锈钢管标准细节比较研究(之一)(续)从欧美不锈钢管标准中的泄漏密实性试验条款看不锈钢管制造质量监管.pdf",
+      "textLen": 25505,
+      "A_material": {
+        "records": 1,
+        "fields": 0,
+        "grades": 0
+      },
+      "B_hydrogen": {
+        "records": 0,
+        "fields": 0,
+        "grades": 0
+      }
+    },
+    {
+      "band": "L",
+      "sampleId": "0969c69d",
+      "title": "445.医用气体管道采用铜管与不锈钢管的技术经济分析_王进军.pdf - 445.医用气体管道采用铜管与不锈钢管的技术经济分析_王进军.pdf",
+      "textLen": 29849,
+      "A_material": {
+        "records": 5,
+        "fields": 32,
+        "grades": 3
+      },
+      "B_hydrogen": {
+        "records": 4,
+        "fields": 23,
+        "grades": 2
+      }
+    },
+    {
+      "band": "L",
+      "sampleId": "9b106f35",
+      "title": "834.不锈钢生产转向亚洲市场充满变数.pdf - 834.不锈钢生产转向亚洲市场充满变数.pdf",
+      "textLen": 12638,
+      "A_material": {
+        "records": 3,
+        "fields": 0,
+        "grades": 0
+      },
+      "B_hydrogen": {
+        "records": 0,
+        "fields": 0,
+        "grades": 0
+      }
+    },
+    {
+      "band": "L",
+      "sampleId": "981ec714",
+      "title": "2643.不锈钢市场将温和回暖.pdf - 2643.不锈钢市场将温和回暖.pdf",
+      "textLen": 11389,
+      "A_material": {
+        "records": 2,
+        "fields": 1,
+        "grades": 1
+      },
+      "B_hydrogen": {
+        "records": 0,
+        "fields": 0,
+        "grades": 0
+      }
+    },
+    {
+      "band": "CTRL",
+      "sampleId": "3cd322ea",
+      "title": "100.烟灶新品推荐.pdf - 100.烟灶新品推荐.pdf",
+      "A_material": {
+        "records": 14,
+        "fields": 5,
+        "grades": 10
+      }
+    },
+    {
+      "band": "CTRL",
+      "sampleId": "7d4e813a",
+      "title": "101.ACES装置高压甲铵冷凝器列管角焊缝的修复.pdf - 101.ACES装置高压甲铵冷凝器列管角焊缝的修复.pdf",
+      "A_material": {
+        "records": 6,
+        "fields": 18,
+        "grades": 3
+      }
+    }
+  ]
+}
